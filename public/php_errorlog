@@ -1,0 +1,8 @@
+[24-Apr-2025 00:15:30 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/customer/www/mundoenverde.com/public_html/public/../vendor/autoload.php' (include_path='.:/usr/local/php82/pear') in /home/customer/www/mundoenverde.com/public_html/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/customer/www/mundoenverde.com/public_html/public/index.php on line 14
+[24-Apr-2025 00:15:50 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/customer/www/mundoenverde.com/public_html/public/../vendor/autoload.php' (include_path='.:/usr/local/php82/pear') in /home/customer/www/mundoenverde.com/public_html/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/customer/www/mundoenverde.com/public_html/public/index.php on line 14

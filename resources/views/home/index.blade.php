@@ -1,0 +1,9 @@
+@extends('layouts.app')
+@section('content')
+    @include('home.banner')
+    @include('home.featuredProducts')
+    @include('home.categories')
+    @include('home.selections')
+    @include('home.blogs')
+    @include('home.brands')
+@endsection

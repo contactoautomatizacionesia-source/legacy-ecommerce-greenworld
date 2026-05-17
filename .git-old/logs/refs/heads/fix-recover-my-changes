@@ -1,0 +1,6 @@
+0000000000000000000000000000000000000000 fa6e788f8a1807cb8b4df30e43d58bc2dbd61cd4 londo2506 <contactolondo@gmail.com> 1760674211 -0500	branch: Created from HEAD
+fa6e788f8a1807cb8b4df30e43d58bc2dbd61cd4 35edafb668bf97acde61359ab505065f6a7393fa londo2506 <contactolondo@gmail.com> 1760675752 -0500	commit: fix: recover my previous changes and resolve header conflict
+35edafb668bf97acde61359ab505065f6a7393fa fa6e788f8a1807cb8b4df30e43d58bc2dbd61cd4 londo2506 <contactolondo@gmail.com> 1761175295 -0500	reset: moving to origin/main
+fa6e788f8a1807cb8b4df30e43d58bc2dbd61cd4 dfe36d6eff5fce50bc4eaec4792fd1ccfdaab8cb londo2506 <contactolondo@gmail.com> 1761535674 -0500	commit: Commit firmado con pinentry-w32
+dfe36d6eff5fce50bc4eaec4792fd1ccfdaab8cb 15f3f5b01448626904753127090093b37d54ebc2 londo2506 <contactolondo@gmail.com> 1761536556 -0500	rebase (finish): refs/heads/fix-recover-my-changes onto 35edafb668bf97acde61359ab505065f6a7393fa
+15f3f5b01448626904753127090093b37d54ebc2 74093bf62ae8d752737c2c309484b120a9e73258 londo2506 <contactolondo@gmail.com> 1761536809 -0500	rebase (finish): refs/heads/fix-recover-my-changes onto f88cb3b142d9ce8737d189ec0a8f0391c0da4eff

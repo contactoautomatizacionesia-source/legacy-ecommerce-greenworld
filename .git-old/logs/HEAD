@@ -1,0 +1,81 @@
+0000000000000000000000000000000000000000 efdb8dd65fbd99fc9add0917899f2030434f0c7b londo2506 <contactolondo@gmail.com> 1757861443 -0500	clone: from https://github.com/rosadelvalles/mundoverde.git
+efdb8dd65fbd99fc9add0917899f2030434f0c7b 86d4e9c603f5258bf812099a085112f62c4387ba londo2506 <contactolondo@gmail.com> 1757862247 -0500	checkout: moving from main to feature/dataLayer-tracking
+86d4e9c603f5258bf812099a085112f62c4387ba 86d4e9c603f5258bf812099a085112f62c4387ba londo2506 <contactolondo@gmail.com> 1757862719 -0500	checkout: moving from feature/dataLayer-tracking to feature/dataLayer-tracking
+86d4e9c603f5258bf812099a085112f62c4387ba 277d404b6c86b493886683906f88f06bac31fea9 londo2506 <contactolondo@gmail.com> 1757862865 -0500	checkout: moving from feature/dataLayer-tracking to develop
+277d404b6c86b493886683906f88f06bac31fea9 86d4e9c603f5258bf812099a085112f62c4387ba londo2506 <contactolondo@gmail.com> 1757862920 -0500	checkout: moving from develop to feature/dataLayer-tracking
+86d4e9c603f5258bf812099a085112f62c4387ba 277d404b6c86b493886683906f88f06bac31fea9 londo2506 <contactolondo@gmail.com> 1757862927 -0500	merge develop: Fast-forward
+277d404b6c86b493886683906f88f06bac31fea9 199663e9ba30aabd0d5cf1f47002d48185494bde londo2506 <contactolondo@gmail.com> 1757878330 -0500	commit: Fix undefined property error in ShopGridController and improve error handling
+199663e9ba30aabd0d5cf1f47002d48185494bde efdb8dd65fbd99fc9add0917899f2030434f0c7b londo2506 <contactolondo@gmail.com> 1759088323 -0500	checkout: moving from feature/dataLayer-tracking to main
+efdb8dd65fbd99fc9add0917899f2030434f0c7b 9eacc3e10d34331445d14620ab9d6d7311d701ab londo2506 <contactolondo@gmail.com> 1759088424 -0500	pull origin main: Fast-forward
+9eacc3e10d34331445d14620ab9d6d7311d701ab 199663e9ba30aabd0d5cf1f47002d48185494bde londo2506 <contactolondo@gmail.com> 1759105262 -0500	checkout: moving from main to feature/dataLayer-tracking
+199663e9ba30aabd0d5cf1f47002d48185494bde 9eacc3e10d34331445d14620ab9d6d7311d701ab londo2506 <contactolondo@gmail.com> 1759105276 -0500	merge main: Fast-forward
+9eacc3e10d34331445d14620ab9d6d7311d701ab 8519ccea028f2fb5d26fd56cb723af2419b8d73f londo2506 <contactolondo@gmail.com> 1759120595 -0500	commit: "Fix: Resolve searchbox 500 Internal Server Error in ShopGridController
+8519ccea028f2fb5d26fd56cb723af2419b8d73f 9eacc3e10d34331445d14620ab9d6d7311d701ab londo2506 <contactolondo@gmail.com> 1759120794 -0500	reset: moving to HEAD~1
+9eacc3e10d34331445d14620ab9d6d7311d701ab 8519ccea028f2fb5d26fd56cb723af2419b8d73f londo2506 <contactolondo@gmail.com> 1759120986 -0500	pull origin feature/dataLayer-tracking: Fast-forward
+8519ccea028f2fb5d26fd56cb723af2419b8d73f 9ddcdd740a8834785fb50f91ba9683a73f7e76fc londo2506 <contactolondo@gmail.com> 1759234284 -0500	commit: Actualizar .gitignore para ignorar config/debugbar.php
+9ddcdd740a8834785fb50f91ba9683a73f7e76fc 277d404b6c86b493886683906f88f06bac31fea9 londo2506 <contactolondo@gmail.com> 1759234372 -0500	checkout: moving from feature/dataLayer-tracking to develop
+277d404b6c86b493886683906f88f06bac31fea9 9ddcdd740a8834785fb50f91ba9683a73f7e76fc londo2506 <contactolondo@gmail.com> 1759234379 -0500	merge feature/dataLayer-tracking: Fast-forward
+9ddcdd740a8834785fb50f91ba9683a73f7e76fc 13d372945ce409881687513f4c640048e84f10be londo2506 <contactolondo@gmail.com> 1759237584 -0500	commit: Corregir error de $totalCategories indefinido en sidebar.blade.php
+13d372945ce409881687513f4c640048e84f10be 9eacc3e10d34331445d14620ab9d6d7311d701ab londo2506 <contactolondo@gmail.com> 1759860824 -0500	checkout: moving from develop to main
+9eacc3e10d34331445d14620ab9d6d7311d701ab 9ddcdd740a8834785fb50f91ba9683a73f7e76fc londo2506 <contactolondo@gmail.com> 1759860926 -0500	checkout: moving from main to feature/dataLayer-tracking
+9ddcdd740a8834785fb50f91ba9683a73f7e76fc a895309423c99de496cfb2e456916e04de1e18c3 londo2506 <contactolondo@gmail.com> 1759861217 -0500	merge origin/main: Fast-forward
+a895309423c99de496cfb2e456916e04de1e18c3 a895309423c99de496cfb2e456916e04de1e18c3 londo2506 <contactolondo@gmail.com> 1759863784 -0500	reset: moving to HEAD
+a895309423c99de496cfb2e456916e04de1e18c3 36b52afccb95e31e06733cf8752dffdcfc880f01 londo2506 <contactolondo@gmail.com> 1759867153 -0500	commit: Fixed breadcrumb duplicate filter to display categories correctly
+36b52afccb95e31e06733cf8752dffdcfc880f01 13d372945ce409881687513f4c640048e84f10be londo2506 <contactolondo@gmail.com> 1759867411 -0500	checkout: moving from feature/dataLayer-tracking to develop
+13d372945ce409881687513f4c640048e84f10be 6dbd77798fa9f702f64521856ae8e3403557098a londo2506 <contactolondo@gmail.com> 1759867431 -0500	pull origin: Fast-forward
+6dbd77798fa9f702f64521856ae8e3403557098a e1bbecd3e391c6a697734138d84e93342a1cac61 londo2506 <contactolondo@gmail.com> 1759867475 -0500	merge feature/dataLayer-tracking: Merge made by the 'ort' strategy.
+e1bbecd3e391c6a697734138d84e93342a1cac61 36b52afccb95e31e06733cf8752dffdcfc880f01 londo2506 <contactolondo@gmail.com> 1759870067 -0500	checkout: moving from develop to feature/dataLayer-tracking
+36b52afccb95e31e06733cf8752dffdcfc880f01 a7d80efaaae1e8baca33f613e7b1b28064ae3a62 londo2506 <contactolondo@gmail.com> 1759871873 -0500	commit: Commit firmado con la nueva clave GPG
+a7d80efaaae1e8baca33f613e7b1b28064ae3a62 e1bbecd3e391c6a697734138d84e93342a1cac61 londo2506 <contactolondo@gmail.com> 1759872071 -0500	checkout: moving from feature/dataLayer-tracking to develop
+e1bbecd3e391c6a697734138d84e93342a1cac61 5873a8997cda4db4cb4bfd4d8ff27ce1222a7bcd londo2506 <contactolondo@gmail.com> 1759872091 -0500	merge feature/dataLayer-tracking: Merge made by the 'ort' strategy.
+5873a8997cda4db4cb4bfd4d8ff27ce1222a7bcd 9ddcdd740a8834785fb50f91ba9683a73f7e76fc londo2506 <contactolondo@gmail.com> 1760127569 -0500	reset: moving to HEAD~4
+9ddcdd740a8834785fb50f91ba9683a73f7e76fc 9ddcdd740a8834785fb50f91ba9683a73f7e76fc londo2506 <contactolondo@gmail.com> 1760127851 -0500	reset: moving to HEAD
+9ddcdd740a8834785fb50f91ba9683a73f7e76fc f9c7a9195f745e3e6c3149626513914c267a9c0b londo2506 <contactolondo@gmail.com> 1760127909 -0500	commit: feat: Nuevos cambios de datalayer y corrección de breadcrumb, ahora firmados.
+f9c7a9195f745e3e6c3149626513914c267a9c0b aac031e75d10bc1620c69ade4ccfde23e80cf841 londo2506 <contactolondo@gmail.com> 1760403346 -0500	pull --all: Merge made by the 'ort' strategy.
+aac031e75d10bc1620c69ade4ccfde23e80cf841 f9c7a9195f745e3e6c3149626513914c267a9c0b londo2506 <contactolondo@gmail.com> 1760403631 -0500	reset: moving to ORIG_HEAD
+f9c7a9195f745e3e6c3149626513914c267a9c0b 9470e2ebdaef7cbb9789aea3cdcdc76f47e68886 londo2506 <contactolondo@gmail.com> 1760403813 -0500	reset: moving to origin/develop
+9470e2ebdaef7cbb9789aea3cdcdc76f47e68886 a7d80efaaae1e8baca33f613e7b1b28064ae3a62 londo2506 <contactolondo@gmail.com> 1760403908 -0500	checkout: moving from develop to feature/Datalayer-tracking
+a7d80efaaae1e8baca33f613e7b1b28064ae3a62 9eacc3e10d34331445d14620ab9d6d7311d701ab londo2506 <contactolondo@gmail.com> 1760403934 -0500	checkout: moving from feature/Datalayer-tracking to main
+9eacc3e10d34331445d14620ab9d6d7311d701ab 85ad6f4920150d7887e280a5ee00dc73850a07f2 londo2506 <contactolondo@gmail.com> 1760404123 -0500	pull origin main: Fast-forward
+85ad6f4920150d7887e280a5ee00dc73850a07f2 a7d80efaaae1e8baca33f613e7b1b28064ae3a62 londo2506 <contactolondo@gmail.com> 1760404170 -0500	checkout: moving from main to feature/Datalayer-tracking
+a7d80efaaae1e8baca33f613e7b1b28064ae3a62 85ad6f4920150d7887e280a5ee00dc73850a07f2 londo2506 <contactolondo@gmail.com> 1760404170 -0500	merge main: Fast-forward
+85ad6f4920150d7887e280a5ee00dc73850a07f2 85ad6f4920150d7887e280a5ee00dc73850a07f2 londo2506 <contactolondo@gmail.com> 1760404332 -0500	checkout: moving from feature/Datalayer-tracking to feature/dataLayer-tracking
+85ad6f4920150d7887e280a5ee00dc73850a07f2 21c04907c9324cab7526e434aafb42cfeef16be8 londo2506 <contactolondo@gmail.com> 1760417599 -0500	commit: feat: implement product autocomplete search with improved error handling
+21c04907c9324cab7526e434aafb42cfeef16be8 9470e2ebdaef7cbb9789aea3cdcdc76f47e68886 londo2506 <contactolondo@gmail.com> 1760417792 -0500	checkout: moving from feature/dataLayer-tracking to develop
+9470e2ebdaef7cbb9789aea3cdcdc76f47e68886 8c6a297bc771eb6fa163e7ff642aab24200be49e londo2506 <contactolondo@gmail.com> 1760417804 -0500	merge feature/dataLayer-tracking: Merge made by the 'ort' strategy.
+8c6a297bc771eb6fa163e7ff642aab24200be49e 85ad6f4920150d7887e280a5ee00dc73850a07f2 londo2506 <contactolondo@gmail.com> 1760653367 -0500	checkout: moving from develop to main
+85ad6f4920150d7887e280a5ee00dc73850a07f2 85ad6f4920150d7887e280a5ee00dc73850a07f2 londo2506 <contactolondo@gmail.com> 1760671714 -0500	checkout: moving from main to fix-breadcrumbs-responsive
+85ad6f4920150d7887e280a5ee00dc73850a07f2 85ad6f4920150d7887e280a5ee00dc73850a07f2 londo2506 <contactolondo@gmail.com> 1760672701 -0500	reset: moving to HEAD
+85ad6f4920150d7887e280a5ee00dc73850a07f2 fa6e788f8a1807cb8b4df30e43d58bc2dbd61cd4 londo2506 <contactolondo@gmail.com> 1760672710 -0500	merge origin/main: Fast-forward
+fa6e788f8a1807cb8b4df30e43d58bc2dbd61cd4 fa6e788f8a1807cb8b4df30e43d58bc2dbd61cd4 londo2506 <contactolondo@gmail.com> 1760674211 -0500	checkout: moving from fix-breadcrumbs-responsive to fix-recover-my-changes
+fa6e788f8a1807cb8b4df30e43d58bc2dbd61cd4 fa6e788f8a1807cb8b4df30e43d58bc2dbd61cd4 londo2506 <contactolondo@gmail.com> 1760674263 -0500	reset: moving to HEAD
+fa6e788f8a1807cb8b4df30e43d58bc2dbd61cd4 35edafb668bf97acde61359ab505065f6a7393fa londo2506 <contactolondo@gmail.com> 1760675752 -0500	commit: fix: recover my previous changes and resolve header conflict
+35edafb668bf97acde61359ab505065f6a7393fa 8c6a297bc771eb6fa163e7ff642aab24200be49e londo2506 <contactolondo@gmail.com> 1760675876 -0500	checkout: moving from fix-recover-my-changes to develop
+8c6a297bc771eb6fa163e7ff642aab24200be49e 226fc5beadfcd77e8b048835e4eff82c4e289e5b londo2506 <contactolondo@gmail.com> 1760675922 -0500	pull origin develop: Fast-forward
+226fc5beadfcd77e8b048835e4eff82c4e289e5b 036f053e0308425f018288e50eb676cf1ab26c58 londo2506 <contactolondo@gmail.com> 1760675951 -0500	merge fix-recover-my-changes: Merge made by the 'ort' strategy.
+036f053e0308425f018288e50eb676cf1ab26c58 21c04907c9324cab7526e434aafb42cfeef16be8 londo2506 <contactolondo@gmail.com> 1760893709 -0500	checkout: moving from develop to feature/dataLayer-tracking
+21c04907c9324cab7526e434aafb42cfeef16be8 036f053e0308425f018288e50eb676cf1ab26c58 londo2506 <contactolondo@gmail.com> 1760893819 -0500	merge origin/develop: Fast-forward
+036f053e0308425f018288e50eb676cf1ab26c58 036f053e0308425f018288e50eb676cf1ab26c58 londo2506 <contactolondo@gmail.com> 1760911477 -0500	checkout: moving from feature/dataLayer-tracking to develop
+036f053e0308425f018288e50eb676cf1ab26c58 036f053e0308425f018288e50eb676cf1ab26c58 londo2506 <contactolondo@gmail.com> 1760911572 -0500	checkout: moving from develop to feature/dataLayer-tracking
+036f053e0308425f018288e50eb676cf1ab26c58 036f053e0308425f018288e50eb676cf1ab26c58 londo2506 <contactolondo@gmail.com> 1760930901 -0500	reset: moving to HEAD
+036f053e0308425f018288e50eb676cf1ab26c58 036f053e0308425f018288e50eb676cf1ab26c58 londo2506 <contactolondo@gmail.com> 1760931104 -0500	reset: moving to HEAD
+036f053e0308425f018288e50eb676cf1ab26c58 35edafb668bf97acde61359ab505065f6a7393fa londo2506 <contactolondo@gmail.com> 1760931265 -0500	checkout: moving from feature/dataLayer-tracking to fix-recover-my-changes
+35edafb668bf97acde61359ab505065f6a7393fa 35edafb668bf97acde61359ab505065f6a7393fa londo2506 <contactolondo@gmail.com> 1760999356 -0500	reset: moving to HEAD
+35edafb668bf97acde61359ab505065f6a7393fa 35edafb668bf97acde61359ab505065f6a7393fa londo2506 <contactolondo@gmail.com> 1761017073 -0500	reset: moving to HEAD
+35edafb668bf97acde61359ab505065f6a7393fa 35edafb668bf97acde61359ab505065f6a7393fa londo2506 <contactolondo@gmail.com> 1761018634 -0500	reset: moving to HEAD
+35edafb668bf97acde61359ab505065f6a7393fa 35edafb668bf97acde61359ab505065f6a7393fa londo2506 <contactolondo@gmail.com> 1761174558 -0500	reset: moving to HEAD
+35edafb668bf97acde61359ab505065f6a7393fa fa6e788f8a1807cb8b4df30e43d58bc2dbd61cd4 londo2506 <contactolondo@gmail.com> 1761175295 -0500	reset: moving to origin/main
+fa6e788f8a1807cb8b4df30e43d58bc2dbd61cd4 fa6e788f8a1807cb8b4df30e43d58bc2dbd61cd4 londo2506 <contactolondo@gmail.com> 1761175774 -0500	reset: moving to HEAD
+fa6e788f8a1807cb8b4df30e43d58bc2dbd61cd4 fa6e788f8a1807cb8b4df30e43d58bc2dbd61cd4 londo2506 <contactolondo@gmail.com> 1761358262 -0500	reset: moving to HEAD
+fa6e788f8a1807cb8b4df30e43d58bc2dbd61cd4 fa6e788f8a1807cb8b4df30e43d58bc2dbd61cd4 londo2506 <contactolondo@gmail.com> 1761429405 -0500	reset: moving to HEAD
+fa6e788f8a1807cb8b4df30e43d58bc2dbd61cd4 dfe36d6eff5fce50bc4eaec4792fd1ccfdaab8cb londo2506 <contactolondo@gmail.com> 1761535674 -0500	commit: Commit firmado con pinentry-w32
+dfe36d6eff5fce50bc4eaec4792fd1ccfdaab8cb 35edafb668bf97acde61359ab505065f6a7393fa londo2506 <contactolondo@gmail.com> 1761536278 -0500	pull --rebase origin fix-recover-my-changes (start): checkout 35edafb668bf97acde61359ab505065f6a7393fa
+35edafb668bf97acde61359ab505065f6a7393fa 15f3f5b01448626904753127090093b37d54ebc2 londo2506 <contactolondo@gmail.com> 1761536533 -0500	rebase (continue): Commit firmado con pinentry-w32
+15f3f5b01448626904753127090093b37d54ebc2 15f3f5b01448626904753127090093b37d54ebc2 londo2506 <contactolondo@gmail.com> 1761536556 -0500	rebase (finish): returning to refs/heads/fix-recover-my-changes
+15f3f5b01448626904753127090093b37d54ebc2 f88cb3b142d9ce8737d189ec0a8f0391c0da4eff londo2506 <contactolondo@gmail.com> 1761536808 -0500	rebase (start): checkout origin/develop
+f88cb3b142d9ce8737d189ec0a8f0391c0da4eff 74093bf62ae8d752737c2c309484b120a9e73258 londo2506 <contactolondo@gmail.com> 1761536809 -0500	rebase (pick): Commit firmado con pinentry-w32
+74093bf62ae8d752737c2c309484b120a9e73258 74093bf62ae8d752737c2c309484b120a9e73258 londo2506 <contactolondo@gmail.com> 1761536809 -0500	rebase (finish): returning to refs/heads/fix-recover-my-changes
+74093bf62ae8d752737c2c309484b120a9e73258 036f053e0308425f018288e50eb676cf1ab26c58 londo2506 <contactolondo@gmail.com> 1761536972 -0500	checkout: moving from fix-recover-my-changes to develop
+036f053e0308425f018288e50eb676cf1ab26c58 f88cb3b142d9ce8737d189ec0a8f0391c0da4eff londo2506 <contactolondo@gmail.com> 1761536978 -0500	pull origin develop: Fast-forward
+f88cb3b142d9ce8737d189ec0a8f0391c0da4eff 74093bf62ae8d752737c2c309484b120a9e73258 londo2506 <contactolondo@gmail.com> 1761536993 -0500	merge fix-recover-my-changes: Fast-forward
+74093bf62ae8d752737c2c309484b120a9e73258 22ccf462ccd618e409bda2a0208bbf8f79f82d33 londo2506 <contactolondo@gmail.com> 1761537353 -0500	commit: fix: added mising footer english translation

@@ -1,0 +1,28 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[remote "origin"]
+	url = https://github.com/rosadelvalles/mundoverde
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "main"]
+	remote = origin
+	merge = refs/heads/main
+	vscode-merge-base = origin/main
+[branch "feature/dataLayer-tracking"]
+	remote = origin
+	merge = refs/heads/feature/dataLayer-tracking
+	vscode-merge-base = origin/feature/dataLayer-tracking
+[branch "develop"]
+	remote = origin
+	merge = refs/heads/develop
+	vscode-merge-base = origin/develop
+[branch "fix-breadcrumbs-responsive"]
+	vscode-merge-base = origin/main
+[branch "fix-recover-my-changes"]
+	vscode-merge-base = origin/main
+	remote = origin
+	merge = refs/heads/fix-recover-my-changes

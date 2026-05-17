@@ -1,0 +1,17 @@
+0000000000000000000000000000000000000000 277d404b6c86b493886683906f88f06bac31fea9 londo2506 <contactolondo@gmail.com> 1757862865 -0500	branch: Created from refs/remotes/origin/develop
+277d404b6c86b493886683906f88f06bac31fea9 9ddcdd740a8834785fb50f91ba9683a73f7e76fc londo2506 <contactolondo@gmail.com> 1759234379 -0500	merge feature/dataLayer-tracking: Fast-forward
+9ddcdd740a8834785fb50f91ba9683a73f7e76fc 13d372945ce409881687513f4c640048e84f10be londo2506 <contactolondo@gmail.com> 1759237584 -0500	commit: Corregir error de $totalCategories indefinido en sidebar.blade.php
+13d372945ce409881687513f4c640048e84f10be 6dbd77798fa9f702f64521856ae8e3403557098a londo2506 <contactolondo@gmail.com> 1759867431 -0500	pull origin: Fast-forward
+6dbd77798fa9f702f64521856ae8e3403557098a e1bbecd3e391c6a697734138d84e93342a1cac61 londo2506 <contactolondo@gmail.com> 1759867475 -0500	merge feature/dataLayer-tracking: Merge made by the 'ort' strategy.
+e1bbecd3e391c6a697734138d84e93342a1cac61 5873a8997cda4db4cb4bfd4d8ff27ce1222a7bcd londo2506 <contactolondo@gmail.com> 1759872091 -0500	merge feature/dataLayer-tracking: Merge made by the 'ort' strategy.
+5873a8997cda4db4cb4bfd4d8ff27ce1222a7bcd 9ddcdd740a8834785fb50f91ba9683a73f7e76fc londo2506 <contactolondo@gmail.com> 1760127569 -0500	reset: moving to HEAD~4
+9ddcdd740a8834785fb50f91ba9683a73f7e76fc f9c7a9195f745e3e6c3149626513914c267a9c0b londo2506 <contactolondo@gmail.com> 1760127909 -0500	commit: feat: Nuevos cambios de datalayer y corrección de breadcrumb, ahora firmados.
+f9c7a9195f745e3e6c3149626513914c267a9c0b aac031e75d10bc1620c69ade4ccfde23e80cf841 londo2506 <contactolondo@gmail.com> 1760403346 -0500	pull --all: Merge made by the 'ort' strategy.
+aac031e75d10bc1620c69ade4ccfde23e80cf841 f9c7a9195f745e3e6c3149626513914c267a9c0b londo2506 <contactolondo@gmail.com> 1760403631 -0500	reset: moving to ORIG_HEAD
+f9c7a9195f745e3e6c3149626513914c267a9c0b 9470e2ebdaef7cbb9789aea3cdcdc76f47e68886 londo2506 <contactolondo@gmail.com> 1760403813 -0500	reset: moving to origin/develop
+9470e2ebdaef7cbb9789aea3cdcdc76f47e68886 8c6a297bc771eb6fa163e7ff642aab24200be49e londo2506 <contactolondo@gmail.com> 1760417804 -0500	merge feature/dataLayer-tracking: Merge made by the 'ort' strategy.
+8c6a297bc771eb6fa163e7ff642aab24200be49e 226fc5beadfcd77e8b048835e4eff82c4e289e5b londo2506 <contactolondo@gmail.com> 1760675922 -0500	pull origin develop: Fast-forward
+226fc5beadfcd77e8b048835e4eff82c4e289e5b 036f053e0308425f018288e50eb676cf1ab26c58 londo2506 <contactolondo@gmail.com> 1760675951 -0500	merge fix-recover-my-changes: Merge made by the 'ort' strategy.
+036f053e0308425f018288e50eb676cf1ab26c58 f88cb3b142d9ce8737d189ec0a8f0391c0da4eff londo2506 <contactolondo@gmail.com> 1761536978 -0500	pull origin develop: Fast-forward
+f88cb3b142d9ce8737d189ec0a8f0391c0da4eff 74093bf62ae8d752737c2c309484b120a9e73258 londo2506 <contactolondo@gmail.com> 1761536993 -0500	merge fix-recover-my-changes: Fast-forward
+74093bf62ae8d752737c2c309484b120a9e73258 22ccf462ccd618e409bda2a0208bbf8f79f82d33 londo2506 <contactolondo@gmail.com> 1761537353 -0500	commit: fix: added mising footer english translation

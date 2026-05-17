@@ -1,0 +1,14 @@
+0000000000000000000000000000000000000000 86d4e9c603f5258bf812099a085112f62c4387ba londo2506 <contactolondo@gmail.com> 1757862247 -0500	branch: Created from refs/remotes/origin/feature/dataLayer-tracking
+86d4e9c603f5258bf812099a085112f62c4387ba 277d404b6c86b493886683906f88f06bac31fea9 londo2506 <contactolondo@gmail.com> 1757862927 -0500	merge develop: Fast-forward
+277d404b6c86b493886683906f88f06bac31fea9 199663e9ba30aabd0d5cf1f47002d48185494bde londo2506 <contactolondo@gmail.com> 1757878330 -0500	commit: Fix undefined property error in ShopGridController and improve error handling
+199663e9ba30aabd0d5cf1f47002d48185494bde 9eacc3e10d34331445d14620ab9d6d7311d701ab londo2506 <contactolondo@gmail.com> 1759105276 -0500	merge main: Fast-forward
+9eacc3e10d34331445d14620ab9d6d7311d701ab 8519ccea028f2fb5d26fd56cb723af2419b8d73f londo2506 <contactolondo@gmail.com> 1759120595 -0500	commit: "Fix: Resolve searchbox 500 Internal Server Error in ShopGridController
+8519ccea028f2fb5d26fd56cb723af2419b8d73f 9eacc3e10d34331445d14620ab9d6d7311d701ab londo2506 <contactolondo@gmail.com> 1759120794 -0500	reset: moving to HEAD~1
+9eacc3e10d34331445d14620ab9d6d7311d701ab 8519ccea028f2fb5d26fd56cb723af2419b8d73f londo2506 <contactolondo@gmail.com> 1759120986 -0500	pull origin feature/dataLayer-tracking: Fast-forward
+8519ccea028f2fb5d26fd56cb723af2419b8d73f 9ddcdd740a8834785fb50f91ba9683a73f7e76fc londo2506 <contactolondo@gmail.com> 1759234284 -0500	commit: Actualizar .gitignore para ignorar config/debugbar.php
+9ddcdd740a8834785fb50f91ba9683a73f7e76fc a895309423c99de496cfb2e456916e04de1e18c3 londo2506 <contactolondo@gmail.com> 1759861217 -0500	merge origin/main: Fast-forward
+a895309423c99de496cfb2e456916e04de1e18c3 36b52afccb95e31e06733cf8752dffdcfc880f01 londo2506 <contactolondo@gmail.com> 1759867153 -0500	commit: Fixed breadcrumb duplicate filter to display categories correctly
+36b52afccb95e31e06733cf8752dffdcfc880f01 a7d80efaaae1e8baca33f613e7b1b28064ae3a62 londo2506 <contactolondo@gmail.com> 1759871873 -0500	commit: Commit firmado con la nueva clave GPG
+a7d80efaaae1e8baca33f613e7b1b28064ae3a62 85ad6f4920150d7887e280a5ee00dc73850a07f2 londo2506 <contactolondo@gmail.com> 1760404170 -0500	merge main: Fast-forward
+85ad6f4920150d7887e280a5ee00dc73850a07f2 21c04907c9324cab7526e434aafb42cfeef16be8 londo2506 <contactolondo@gmail.com> 1760417599 -0500	commit: feat: implement product autocomplete search with improved error handling
+21c04907c9324cab7526e434aafb42cfeef16be8 036f053e0308425f018288e50eb676cf1ab26c58 londo2506 <contactolondo@gmail.com> 1760893819 -0500	merge origin/develop: Fast-forward
